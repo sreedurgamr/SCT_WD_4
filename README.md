@@ -25,6 +25,9 @@ The application helps users manage daily tasks efficiently with simple and inter
 
 ---
 
+## 📂 Project Structure
+
+
 ---
 
 ## ▶️ How to Run the Project
@@ -57,16 +60,4 @@ A fully functional **To-Do Web App** that allows users to:
 ## 👩‍💻 Author
 
 **Sreedurga MR**
-
----
-
-## 📌 Acknowledgement
-
-Thanks to **SkillCraft Technology** for providing this hands-on learning opportunity to enhance web development skills.
-
----
-
-⭐ If you like this project, don’t forget to star the repository!
-
-## 📂 Project Structure
 
